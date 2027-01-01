@@ -1,0 +1,26 @@
+# Default parameters for the maturity functions.
+#
+# These are typical starting values only. They depend on the cementitious
+# materials, admixtures and temperature range of the actual mixture.
+# ASTM C1074 has procedures for determining the datum temperature and the
+# activation energy for a specific mixture from mortar-cube tests at several
+# curing temperatures. Confirm every value before relying on a result.
+# The same values must be used for the calibration and for the field estimate;
+# `calibrate` stores them in the calibration file and `estimate` reads them back.
+
+# Which maturity index the strength relationship is fitted to:
+# nurse_saul (temperature-time factor) or arrhenius (equivalent age).
+maturity_function: nurse_saul
+
+# Nurse-Saul datum temperature, deg C: the temperature at or below which the
+# concrete is assumed to gain no strength. Values between about -10 and 0 deg C
+# are common in the literature (-10 is the traditional value). Starting value only.
+datum_temperature_c: 0.0
+
+# Apparent activation energy for the Arrhenius function, J/mol. Values of
+# roughly 33,000 to 45,000 J/mol are often quoted for plain portland cement
+# concrete; blended cements and admixtures can differ a lot. Starting value only.
+activation_energy_j_per_mol: 40000
+
+# Reference temperature for equivalent age, deg C (20 and 23 are both in common use).
+reference_temperature_c: 20.0
