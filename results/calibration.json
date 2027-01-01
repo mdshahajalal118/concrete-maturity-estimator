@@ -1,0 +1,15 @@
+{
+  "maturity_function": "nurse_saul",
+  "maturity_units": "deg C-h",
+  "a": -44.320830442251626,
+  "b": 19.636472061778413,
+  "r2": 0.9975732510454182,
+  "residual_std_error_mpa": 0.6210014215247378,
+  "n_points": 5,
+  "maturity_min": 540.0,
+  "maturity_max": 14112.0,
+  "datum_temperature_c": 0.0,
+  "activation_energy_j_per_mol": 40000.0,
+  "reference_temperature_c": 20.0,
+  "source": "calibration.csv"
+}
