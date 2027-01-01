@@ -1,0 +1,8 @@
+# Made-up calibration data for demonstration. One row per test age: the average
+# strength of the companion cylinders and their average curing temperature.
+age_hours,temp_c,strength_mpa
+24,22.5,8.9
+72,22.0,18.7
+168,21.5,26.4
+336,21.5,31.2
+672,21.0,36.8
